@@ -21,3 +21,6 @@ redirect_urls = [ "https://ds-ambientes.vercel.app/auth/callback" ]
 url = "https://ds-ambientes.vercel.app/apps/projects"
 subpath = "projects"
 prefix = "apps"
+
+[network_access]
+allowed_sources = [ "https://ds-ambientes.vercel.app", "https://shopify-staged-uploads.storage.googleapis.com" ]
